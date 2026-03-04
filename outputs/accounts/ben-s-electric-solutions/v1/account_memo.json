@@ -1,0 +1,72 @@
+{
+  "account_id": "ben-s-electric-solutions",
+  "company_name": "Ben's Electric Solutions",
+  "contact_name": "Ben Penoyer",
+  "contact_email": "Ben@Benselectricsolutionsteam.com",
+  "contact_phone": "403-975-1773",
+  "schema_version": "1.0",
+  "memo_version": "v1",
+  "version": "v1",
+  "source": "demo_call",
+  "source_file": "transcript.txt",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "08:00",
+    "end": null,
+    "timezone": "America/Edmonton"
+  },
+  "office_address": "17119 Sundown Road, Southeast Calgary, Alberta, T2X3D4",
+  "services_supported": [
+    "service calls",
+    "odd jobs",
+    "renovations",
+    "troubleshooting",
+    "new custom homes",
+    "tenant improvements",
+    "EV chargers",
+    "hot tub hookups",
+    "panel changes",
+    "service maintenance"
+  ],
+  "emergency_definition": [
+    "emergency work for regular property managers and GCs"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": {
+      "name": "Ben Penoyer",
+      "phone": "403-975-1773"
+    },
+    "fallback_contact": null,
+    "escalation_order": null
+  },
+  "non_emergency_routing_rules": {
+    "action": "Collect caller name, phone, and reason for call, then dispatch for next business day callback",
+    "details": null
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 30,
+    "retries": 1,
+    "fallback_action": "Collect caller information and assure callback within 2 hours",
+    "fallback_message": null
+  },
+  "integration_constraints": [
+    "Jobber integration"
+  ],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "business hours end time",
+    "timezone",
+    "fallback contact for emergency",
+    "escalation order for emergency"
+  ],
+  "notes": "Estimated call volume is around 20-50 calls per week. Interested in trying for three months. Starter plan discussed: $249/month, 500 minutes.",
+  "created_at": "2026-03-04T18:13:12+00:00",
+  "updated_at": "2026-03-04T18:13:12+00:00"
+}

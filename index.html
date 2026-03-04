@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clara Pipeline Dashboard</title>
+  <style>
+    :root {
+      --bg1: #f6fbff;
+      --bg2: #f5fff6;
+      --card: #ffffff;
+      --text: #1d2733;
+      --muted: #5a6673;
+      --line: #d6e2ec;
+      --accent: #116e8a;
+    }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at 5% 0%, var(--bg2), var(--bg1));
+      min-height: 100vh;
+      padding: 24px;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.05);
+      margin-bottom: 16px;
+    }
+    h1, h2 {
+      margin: 0 0 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th, td {
+      border-bottom: 1px solid var(--line);
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .muted {
+      color: var(--muted);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Clara AI Pipeline Dashboard</h1>
+      <p class="muted">Serves quick status from <code>changelog/summary.json</code>.</p>
+    </div>
+
+    <div class="card">
+      <h2>Summary</h2>
+      <div id="summary" class="muted">Loading...</div>
+    </div>
+
+    <div class="card">
+      <h2>Processed Accounts</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Pipeline</th>
+            <th>Case</th>
+            <th>Account</th>
+            <th>Status</th>
+            <th>Artifacts</th>
+          </tr>
+        </thead>
+        <tbody id="accounts">
+          <tr><td colspan="5" class="muted">No data yet.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    async function loadSummary() {
+      const summaryEl = document.getElementById("summary");
+      const accountsEl = document.getElementById("accounts");
+      try {
+        const res = await fetch("./changelog/summary.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("summary.json not found yet");
+        const data = await res.json();
+        summaryEl.textContent =
+          `Demo processed: ${data.total_demo_processed || 0}, Onboarding processed: ${data.total_onboarding_processed || 0}, Errors: ${(data.errors || []).length}`;
+
+        const rows = (data.accounts || []).map((item) => {
+          const accountId = item.account_id || "-";
+          const base = accountId !== "-" ? `./outputs/accounts/${accountId}` : "#";
+          return `<tr>
+            <td>${item.pipeline || "-"}</td>
+            <td>${item.case_id || "-"}</td>
+            <td>${accountId}</td>
+            <td>${item.status || "-"}</td>
+            <td>${accountId !== "-" ? `<a href="${base}/v1/account_memo.json">v1 memo</a> | <a href="${base}/v2/account_memo.json">v2 memo</a> | <a href="${base}/diff.html">diff</a>` : "-"}</td>
+          </tr>`;
+        });
+        accountsEl.innerHTML = rows.length ? rows.join("") : '<tr><td colspan="5" class="muted">No accounts in summary.</td></tr>';
+      } catch (err) {
+        summaryEl.textContent = `No summary yet. Run: python scripts/batch_run.py --pipeline all`;
+        accountsEl.innerHTML = '<tr><td colspan="5" class="muted">Run the pipeline to populate this table.</td></tr>';
+      }
+    }
+
+    loadSummary();
+  </script>
+</body>
+</html>

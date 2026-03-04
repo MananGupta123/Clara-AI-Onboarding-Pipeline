@@ -1,0 +1,67 @@
+{
+  "name": "Pipeline A - Demo to v1",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "pipeline-a",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook-1",
+      "name": "Webhook Trigger",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [250, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Extract input from webhook\nconst body = $json.body || $json;\n\n// Return structured data\nreturn [{\n  json: {\n    case_id: body.case_id,\n    audio_path: body.audio_path || null,\n    transcript_path: body.transcript_path || null,\n    message: `Processing demo case: ${body.case_id}`\n  }\n}];"
+      },
+      "id": "code-1",
+      "name": "Parse Webhook Input",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [500, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Simulate pipeline A execution\n// In a real setup, this would call your Python script via HTTP or another method\n\nconst case_id = $json.case_id;\n\nreturn [{\n  json: {\n    status: 'success',\n    pipeline: 'A',\n    case_id: case_id,\n    message: `Pipeline A executed for case ${case_id}`,\n    outputs: {\n      v1_memo: `/outputs/accounts/${case_id}/v1/account_memo.json`,\n      v1_spec: `/outputs/accounts/${case_id}/v1/agent_spec.json`\n    },\n    note: 'Execute: python scripts/batch_run.py --pipeline a'\n  }\n}];"
+      },
+      "id": "code-2",
+      "name": "Simulate Pipeline A",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [750, 300]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "id": "respond-1",
+      "name": "Respond to Webhook",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [1000, 300]
+    }
+  ],
+  "connections": {
+    "Webhook Trigger": {
+      "main": [[{"node": "Parse Webhook Input", "type": "main", "index": 0}]]
+    },
+    "Parse Webhook Input": {
+      "main": [[{"node": "Simulate Pipeline A", "type": "main", "index": 0}]]
+    },
+    "Simulate Pipeline A": {
+      "main": [[{"node": "Respond to Webhook", "type": "main", "index": 0}]]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "active": false,
+  "tags": []
+}

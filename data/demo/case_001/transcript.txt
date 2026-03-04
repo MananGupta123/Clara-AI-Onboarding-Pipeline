@@ -1,0 +1,126 @@
+Company: Ben's Electric Solutions
+
+Speaker 2: 00:26
+Ben, thank you for joining. I am Nick from Clara.
+
+Speaker 1: 01:30
+I am Bharat from Clara. We help trades businesses with AI agents.
+
+Speaker 3 (Ben): 03:15
+I've been working for myself for about eight years.
+I've been an electrician for 30 years.
+I have a couple guys and vans on the road.
+I do a lot of admin and back-end myself.
+
+Speaker 3 (Ben): 04:16
+I tried a virtual assistant before, but it was not a great fit.
+We use Jobber as our CRM and it helps a lot.
+
+Speaker 3 (Ben): 05:36
+We currently have two company vans, adding a third.
+We also use subcontractors for overflow.
+By year end, aiming for about five vans total.
+
+Speaker 3 (Ben): 07:30
+I handle the office and operations.
+I go in field for quotes and customer-facing tasks.
+
+Speaker 3 (Ben): 08:17
+We do service calls, odd jobs, renovations, troubleshooting.
+We also do projects like new custom homes and tenant improvements.
+We do EV chargers, hot tub hookups, panel changes, and service maintenance.
+
+Speaker 3 (Ben): 10:43
+Most calls are during business hours.
+I get occasional after-hours and weekend calls.
+We are not equipped for broad emergency services.
+For some regular property managers and GCs, we do emergency work.
+I am the one on call.
+
+Speaker 3 (Ben): 12:13
+Previous virtual assistant was a live person (not AI).
+
+Speaker 3 (Ben): 15:02
+I have not experimented with AI before.
+
+Speaker 1: 20:03
+Clara can be customized with smart escalations and routing rules.
+
+Speaker 3 (Ben): 25:42
+First reaction to demo: I really like that. It was pretty good.
+
+Speaker 3 (Ben): 27:55
+I need post-call details: what happened, call details, and follow-up actions.
+
+Speaker 1: 28:08
+Clara can send email, text summaries, and provide dashboard analytics.
+
+Speaker 3 (Ben): 31:06
+Can assign calls to team members from the dashboard.
+
+Speaker 3 (Ben): 31:50
+Need to move information into Jobber after intake.
+
+Speaker 3 (Ben): 32:17
+I need this information over into Jobber after calls.
+
+Speaker 3 (Ben): 24:19
+My phone number is 403-975-1773.
+
+Speaker 3 (Ben): 23:09
+Address for service: 17119 Sundown Road, Southeast Calgary, Alberta, T2X3D4.
+
+Speaker 1: 32:33
+Jobber integration is in process.
+
+Speaker 3 (Ben): 35:58
+Collections and overdue invoices are relevant for us.
+
+Speaker 3 (Ben): 36:06
+I'm improving deposits and credit cards on file.
+
+Speaker 3 (Ben): 37:48
+Answers demo looked great.
+
+Speaker 3 (Ben): 46:57
+After-hours backup workflow and emergency escalation are important.
+
+Speaker 3 (Ben): 48:36
+Need bypass handling: some numbers should route directly (family, key clients).
+
+Speaker 3 (Ben): 50:22
+Current business number is on my cell phone.
+Need call forwarding setup with Clara.
+
+Speaker 1: 24:47
+Standard hours start at 8am.
+
+Speaker 3 (Ben): 55:44
+This could be helpful and beneficial for my business.
+
+Speaker 3 (Ben): 55:56
+Estimated call volume is around 20-50 calls per week.
+
+Speaker 3 (Ben): 58:27
+Interested in trying for three months.
+
+Speaker 1: 59:46
+Starter plan discussed: $249/month, 500 minutes.
+
+Speaker 1: 01:04:10
+Next steps discussed: contract + kickoff call + onboarding configuration.
+
+Speaker 1: 01:04:57
+Company name confirmed: Ben's Electric Solutions.
+
+Speaker 3 (Ben): 01:10:30
+Full name provided: Ben Penoyer.
+
+Speaker 3 (Ben): 01:08:33
+Email confirmed: Ben@Benselectricsolutionsteam.com.
+
+Speaker 3 (Ben): 01:11:52
+No more questions right now, moving forward.
+
+[Redaction note]
+Payment card details and security code spoken near the end of the call were intentionally removed.

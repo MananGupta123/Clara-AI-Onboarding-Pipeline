@@ -1,0 +1,125 @@
+{
+  "account_id": "ben-s-electric-solutions",
+  "changed_at": "2026-03-04T18:13:17+00:00",
+  "changes": [
+    {
+      "field": "company_name",
+      "v1_value": "Ben's Electric Solutions",
+      "v2_value": "Ben's Electric Solutions",
+      "change_type": "confirmed",
+      "reason": "confirmed during onboarding call"
+    },
+    {
+      "field": "contact_name",
+      "v1_value": "Ben Penoyer",
+      "v2_value": "Ben",
+      "change_type": "modified",
+      "reason": "confirmed during onboarding call"
+    },
+    {
+      "field": "contact_email",
+      "v1_value": "Ben@Benselectricsolutionsteam.com",
+      "v2_value": "info@benselectricsolutionsteam.com",
+      "change_type": "modified",
+      "reason": "confirmed during onboarding call"
+    },
+    {
+      "field": "business_hours.days",
+      "v1_value": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "v2_value": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "change_type": "confirmed",
+      "reason": "confirmed during onboarding call"
+    },
+    {
+      "field": "business_hours.start",
+      "v1_value": "08:00",
+      "v2_value": "08:00",
+      "change_type": "confirmed",
+      "reason": "confirmed during onboarding call"
+    },
+    {
+      "field": "business_hours.end",
+      "v1_value": null,
+      "v2_value": "16:35",
+      "change_type": "added",
+      "reason": "confirmed during onboarding call"
+    },
+    {
+      "field": "non_emergency_routing_rules.action",
+      "v1_value": "Collect caller name, phone, and reason for call, then dispatch for next business day callback",
+      "v2_value": "Collect caller name, phone, and reason for call, then dispatch for next business day callback",
+      "change_type": "confirmed",
+      "reason": "confirmed during onboarding call"
+    },
+    {
+      "field": "after_hours_flow_summary",
+      "v1_value": null,
+      "v2_value": "No emergency calls, except for existing builders and one property manager (GNM Pressure Washing) who manages gas stations",
+      "change_type": "added",
+      "reason": "confirmed during onboarding call"
+    },
+    {
+      "field": "office_hours_flow_summary",
+      "v1_value": null,
+      "v2_value": "Clara will answer calls, and if needed, transfer to Ben's second number",
+      "change_type": "added",
+      "reason": "confirmed during onboarding call"
+    },
+    {
+      "field": "questions_or_unknowns",
+      "v1_value": [
+        "business hours end time",
+        "timezone",
+        "fallback contact for emergency",
+        "escalation order for emergency"
+      ],
+      "v2_value": [
+        "Second number details",
+        "GNM Pressure Washing contact details"
+      ],
+      "change_type": "modified",
+      "reason": "confirmed during onboarding call"
+    },
+    {
+      "field": "notes",
+      "v1_value": "Estimated call volume is around 20-50 calls per week. Interested in trying for three months. Starter plan discussed: $249/month, 500 minutes.",
+      "v2_value": "Ben has a second number for personal use, and Clara can transfer calls to it. Ben wants to test Clara before going live. A follow-up call is scheduled for Friday at 2 PM to review test calls and finalize the setup.",
+      "change_type": "modified",
+      "reason": "confirmed during onboarding call"
+    }
+  ],
+  "fields_unchanged": [
+    "business_hours.timezone",
+    "call_transfer_rules.fallback_action",
+    "call_transfer_rules.fallback_message",
+    "call_transfer_rules.retries",
+    "call_transfer_rules.timeout_seconds",
+    "contact_phone",
+    "emergency_definition",
+    "emergency_routing_rules.escalation_order",
+    "emergency_routing_rules.fallback_contact",
+    "emergency_routing_rules.primary_contact.name",
+    "emergency_routing_rules.primary_contact.phone",
+    "integration_constraints",
+    "non_emergency_routing_rules.details",
+    "office_address",
+    "services_supported"
+  ],
+  "questions_resolved": [],
+  "questions_still_open": [
+    "Second number details",
+    "GNM Pressure Washing contact details"
+  ]
+}

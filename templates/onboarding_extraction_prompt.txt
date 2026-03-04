@@ -1,0 +1,59 @@
+You are a data extraction assistant for Clara AI.
+
+Given the following transcript from an ONBOARDING CALL, extract ONLY the information that is NEW, CHANGED, or CONFIRMED compared to what we already have.
+
+EXISTING CONFIGURATION (from demo call):
+---
+{existing_memo_json}
+---
+
+CRITICAL RULES:
+1. ONLY extract information explicitly stated in this onboarding transcript.
+2. If a field is NOT discussed in this transcript, set it to null (we will keep the existing value).
+3. If a field IS discussed and DIFFERS from existing, include the new value.
+4. If a field IS discussed and MATCHES existing, include it (marks as "confirmed").
+5. NEVER hallucinate. If unclear, add to questions_or_unknowns.
+6. Return ONLY valid JSON.
+
+ONBOARDING TRANSCRIPT:
+---
+{transcript}
+---
+
+Return the same JSON structure as above, with only discussed/changed fields populated.
+
+Use EXACTLY this schema structure for the output:
+{
+  "company_name": "string or null",
+  "contact_name": "string or null",
+  "contact_email": "string or null",
+  "contact_phone": "string or null",
+  "business_hours": {
+    "days": ["list of days"] or null,
+    "start": "string or null (HH:MM 24hr)",
+    "end": "string or null (HH:MM 24hr)",
+    "timezone": "string or null (IANA timezone)"
+  },
+  "office_address": "string or null",
+  "services_supported": ["list of services mentioned"],
+  "emergency_definition": ["list of what counts as emergency"],
+  "emergency_routing_rules": {
+    "primary_contact": {"name": "string or null", "phone": "string or null"},
+    "fallback_contact": {"name": "string or null", "phone": "string or null"},
+    "escalation_order": "string or null"
+  },
+  "non_emergency_routing_rules": {
+    "action": "string or null",
+    "collect_fields": ["list of fields to collect"] or null
+  },
+  "call_transfer_rules": {
+    "transfer_timeout_seconds": "number or null",
+    "retry_count": "number or null",
+    "on_transfer_fail": "string or null"
+  },
+  "integration_constraints": ["list of integration rules mentioned"],
+  "after_hours_flow_summary": "string summary or null",
+  "office_hours_flow_summary": "string summary or null",
+  "questions_or_unknowns": ["list of things that are unclear or missing"],
+  "notes": "any other relevant observations"
+}

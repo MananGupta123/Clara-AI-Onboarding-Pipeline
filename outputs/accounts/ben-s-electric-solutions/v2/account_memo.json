@@ -1,0 +1,70 @@
+{
+  "account_id": "ben-s-electric-solutions",
+  "company_name": "Ben's Electric Solutions",
+  "contact_name": "Ben",
+  "contact_email": "info@benselectricsolutionsteam.com",
+  "contact_phone": "403-975-1773",
+  "schema_version": "1.0",
+  "memo_version": "v2",
+  "version": "v2",
+  "source": "onboarding_call",
+  "source_file": "audio.m4a",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "08:00",
+    "end": "16:35",
+    "timezone": "America/Edmonton"
+  },
+  "office_address": "17119 Sundown Road, Southeast Calgary, Alberta, T2X3D4",
+  "services_supported": [
+    "service calls",
+    "odd jobs",
+    "renovations",
+    "troubleshooting",
+    "new custom homes",
+    "tenant improvements",
+    "EV chargers",
+    "hot tub hookups",
+    "panel changes",
+    "service maintenance"
+  ],
+  "emergency_definition": [
+    "emergency work for regular property managers and GCs"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": {
+      "name": "Ben Penoyer",
+      "phone": "403-975-1773"
+    },
+    "fallback_contact": null,
+    "escalation_order": null
+  },
+  "non_emergency_routing_rules": {
+    "action": "Collect caller name, phone, and reason for call, then dispatch for next business day callback",
+    "details": null
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 30,
+    "retries": 1,
+    "fallback_action": "Collect caller information and assure callback within 2 hours",
+    "fallback_message": null
+  },
+  "integration_constraints": [
+    "Jobber integration"
+  ],
+  "after_hours_flow_summary": "No emergency calls, except for existing builders and one property manager (GNM Pressure Washing) who manages gas stations",
+  "office_hours_flow_summary": "Clara will answer calls, and if needed, transfer to Ben's second number",
+  "questions_or_unknowns": [
+    "Second number details",
+    "GNM Pressure Washing contact details"
+  ],
+  "notes": "Ben has a second number for personal use, and Clara can transfer calls to it. Ben wants to test Clara before going live. A follow-up call is scheduled for Friday at 2 PM to review test calls and finalize the setup.",
+  "created_at": "2026-03-04T18:13:12+00:00",
+  "updated_at": "2026-03-04T18:13:17+00:00"
+}

@@ -1,0 +1,44 @@
+# Environment and secrets
+.env
+*.env.local
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.claude/
+
+# Temporary files
+*.tmp
+*.log
+NUL
+
+# Database (keep schema, ignore data)
+db/*.db
+db/*.db-journal
+
+# Temporary outputs
+outputs/accounts/*/v1/*.tmp.json
+outputs/accounts/*/v2/*.tmp.json
+
+# Large media files (optional - keep in data/ folders)
+# *.m4a
+# *.mp4
+# *.wav

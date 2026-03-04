@@ -1,0 +1,351 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Clara Account Memo",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "account_id",
+    "company_name",
+    "contact_name",
+    "contact_email",
+    "contact_phone",
+    "schema_version",
+    "memo_version",
+    "version",
+    "source",
+    "source_file",
+    "business_hours",
+    "office_address",
+    "services_supported",
+    "emergency_definition",
+    "emergency_routing_rules",
+    "non_emergency_routing_rules",
+    "call_transfer_rules",
+    "integration_constraints",
+    "after_hours_flow_summary",
+    "office_hours_flow_summary",
+    "questions_or_unknowns",
+    "notes",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "account_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "company_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contact_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "contact_email": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "contact_phone": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "memo_version": {
+      "type": "string",
+      "enum": [
+        "v1",
+        "v2"
+      ]
+    },
+    "version": {
+      "type": "string",
+      "enum": [
+        "v1",
+        "v2"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "demo_call",
+        "onboarding_call",
+        "onboarding_form"
+      ]
+    },
+    "source_file": {
+      "type": "string"
+    },
+    "business_hours": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "days",
+            "start",
+            "end",
+            "timezone"
+          ],
+          "properties": {
+            "days": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
+            "start": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "end": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "timezone": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "office_address": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "services_supported": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "emergency_definition": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "emergency_routing_rules": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "primary_contact",
+            "fallback_contact",
+            "escalation_order"
+          ],
+          "properties": {
+            "primary_contact": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "name",
+                    "phone"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "phone": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "fallback_contact": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "name",
+                    "phone"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "phone": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "escalation_order": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "non_emergency_routing_rules": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "action",
+            "details"
+          ],
+          "properties": {
+            "action": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "details": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "call_transfer_rules": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "timeout_seconds",
+            "retries",
+            "fallback_action",
+            "fallback_message"
+          ],
+          "properties": {
+            "timeout_seconds": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "retries": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "fallback_action": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "fallback_message": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "integration_constraints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "after_hours_flow_summary": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "office_hours_flow_summary": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "questions_or_unknowns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

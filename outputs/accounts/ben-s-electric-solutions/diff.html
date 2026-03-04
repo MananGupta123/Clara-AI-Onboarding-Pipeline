@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clara Diff - ben-s-electric-solutions</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      margin: 24px;
+      color: #222;
+      background: linear-gradient(120deg, #f6fbff, #f4fff9);
+    }
+    h1, h2 { margin: 0 0 12px; }
+    section {
+      background: #fff;
+      border: 1px solid #dce6ef;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #d7e0e8;
+      padding: 8px;
+      vertical-align: top;
+    }
+    th {
+      background: #f0f6fa;
+      text-align: left;
+    }
+    .added { background: #ebfff0; }
+    .modified { background: #fff8de; }
+    .removed { background: #ffecec; }
+    .json {
+      white-space: pre-wrap;
+      background: #f7fbff;
+      border: 1px dashed #bfd3e4;
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Account Diff: ben-s-electric-solutions</h1>
+
+  <section>
+    <h2>Changelog Summary</h2>
+    <p><strong>Updated:</strong> 2026-03-04T18:00:43+00:00</p>
+    <p><strong>Changes:</strong> 12</p>
+    <p><strong>Fields Unchanged:</strong> 14</p>
+    <p><strong>Questions Resolved:</strong> 0</p>
+    <p><strong>Questions Still Open:</strong> 3</p>
+  </section>
+
+  <section>
+    <h2>Changes</h2>
+    <table>
+      <thead>
+        <tr><th>Field</th><th>Type</th><th>v1 Value</th><th>v2 Value</th></tr>
+      </thead>
+      <tbody>
+        <tr class='confirmed'><td>company_name</td><td>confirmed</td><td>Ben&#x27;s Electric Solutions</td><td>Ben&#x27;s Electric Solutions</td></tr>
+<tr class='modified'><td>contact_name</td><td>modified</td><td>Ben Penoyer</td><td>Ben</td></tr>
+<tr class='modified'><td>contact_email</td><td>modified</td><td>Ben@Benselectricsolutionsteam.com</td><td>info@benselectricsolutionsteam.com</td></tr>
+<tr class='confirmed'><td>business_hours.days</td><td>confirmed</td><td>[&#x27;Monday&#x27;, &#x27;Tuesday&#x27;, &#x27;Wednesday&#x27;, &#x27;Thursday&#x27;, &#x27;Friday&#x27;]</td><td>[&#x27;Monday&#x27;, &#x27;Tuesday&#x27;, &#x27;Wednesday&#x27;, &#x27;Thursday&#x27;, &#x27;Friday&#x27;]</td></tr>
+<tr class='confirmed'><td>business_hours.start</td><td>confirmed</td><td>08:00</td><td>08:00</td></tr>
+<tr class='added'><td>business_hours.end</td><td>added</td><td></td><td>16:35</td></tr>
+<tr class='modified'><td>emergency_definition</td><td>modified</td><td>[&#x27;some regular property managers and GCs&#x27;]</td><td>[&#x27;existing builders&#x27;, &#x27;GNM pressure washing (for properties they manage)&#x27;]</td></tr>
+<tr class='confirmed'><td>emergency_routing_rules.primary_contact.name</td><td>confirmed</td><td>Ben Penoyer</td><td>Ben Penoyer</td></tr>
+<tr class='confirmed'><td>non_emergency_routing_rules.action</td><td>confirmed</td><td>Collect caller name, phone, and reason for call, then dispatch for next business day callback</td><td>Collect caller name, phone, and reason for call, then dispatch for next business day callback</td></tr>
+<tr class='added'><td>after_hours_flow_summary</td><td>added</td><td></td><td>No emergency calls except for existing builders and GNM pressure washing (for properties they manage)</td></tr>
+<tr class='modified'><td>questions_or_unknowns</td><td>modified</td><td>[&#x27;business hours end time&#x27;, &#x27;timezone&#x27;, &#x27;fallback contact for emergency&#x27;, &#x27;escalation order for emergency&#x27;]</td><td>[&#x27;fallback contact for emergency&#x27;, &#x27;escalation order for emergency&#x27;, &#x27;second number setup&#x27;]</td></tr>
+<tr class='modified'><td>notes</td><td>modified</td><td>Estimated call volume is around 20-50 calls per week. Interested in trying for three months. Starter plan discussed: $249/month, 500 minutes.</td><td>Service call fee is $115, and hourly charge is $98. Client wants Clara to mention the service call fee only when asked. Client has a second number that will be used for personal calls and will be set up soon.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Memo Snapshot</h2>
+    <div class="json"><strong>v1</strong>
+{&#x27;account_id&#x27;: &#x27;ben-s-electric-solutions&#x27;, &#x27;company_name&#x27;: &quot;Ben&#x27;s Electric Solutions&quot;, &#x27;contact_name&#x27;: &#x27;Ben Penoyer&#x27;, &#x27;contact_email&#x27;: &#x27;Ben@Benselectricsolutionsteam.com&#x27;, &#x27;contact_phone&#x27;: &#x27;403-975-1773&#x27;, &#x27;schema_version&#x27;: &#x27;1.0&#x27;, &#x27;memo_version&#x27;: &#x27;v1&#x27;, &#x27;version&#x27;: &#x27;v1&#x27;, &#x27;source&#x27;: &#x27;demo_call&#x27;, &#x27;source_file&#x27;: &#x27;transcript.txt&#x27;, &#x27;business_hours&#x27;: {&#x27;days&#x27;: [&#x27;Monday&#x27;, &#x27;Tuesday&#x27;, &#x27;Wednesday&#x27;, &#x27;Thursday&#x27;, &#x27;Friday&#x27;], &#x27;start&#x27;: &#x27;08:00&#x27;, &#x27;end&#x27;: None, &#x27;timezone&#x27;: &#x27;America/Edmonton&#x27;}, &#x27;office_address&#x27;: &#x27;17119 Sundown Road, Southeast Calgary, Alberta, T2X3D4&#x27;, &#x27;services_supported&#x27;: [&#x27;service calls&#x27;, &#x27;odd jobs&#x27;, &#x27;renovations&#x27;, &#x27;troubleshooting&#x27;, &#x27;new custom homes&#x27;, &#x27;tenant improvements&#x27;, &#x27;EV chargers&#x27;, &#x27;hot tub hookups&#x27;, &#x27;panel changes&#x27;, &#x27;service maintenance&#x27;], &#x27;emergency_definition&#x27;: [&#x27;some regular property managers and GCs&#x27;], &#x27;emergency_routing_rules&#x27;: {&#x27;primary_contact&#x27;: {&#x27;name&#x27;: &#x27;Ben Penoyer&#x27;, &#x27;phone&#x27;: &#x27;403-975-1773&#x27;}, &#x27;fallback_contact&#x27;: None, &#x27;escalation_order&#x27;: None}, &#x27;non_emergency_routing_rules&#x27;: {&#x27;action&#x27;: &#x27;Collect caller name, phone, and reason for call, then dispatch for next business day callback&#x27;, &#x27;details&#x27;: None}, &#x27;call_transfer_rules&#x27;: {&#x27;timeout_seconds&#x27;: 30, &#x27;retries&#x27;: 1, &#x27;fallback_action&#x27;: &#x27;Collect caller information and assure callback within 2 hours&#x27;, &#x27;fallback_message&#x27;: None}, &#x27;integration_constraints&#x27;: [&#x27;Jobber integration&#x27;], &#x27;after_hours_flow_summary&#x27;: None, &#x27;office_hours_flow_summary&#x27;: None, &#x27;questions_or_unknowns&#x27;: [&#x27;business hours end time&#x27;, &#x27;timezone&#x27;, &#x27;fallback contact for emergency&#x27;, &#x27;escalation order for emergency&#x27;], &#x27;notes&#x27;: &#x27;Estimated call volume is around 20-50 calls per week. Interested in trying for three months. Starter plan discussed: $249/month, 500 minutes.&#x27;, &#x27;created_at&#x27;: &#x27;2026-03-04T18:00:38+00:00&#x27;, &#x27;updated_at&#x27;: &#x27;2026-03-04T18:00:38+00:00&#x27;}</div>
+    <br />
+    <div class="json"><strong>v2</strong>
+{&#x27;account_id&#x27;: &#x27;ben-s-electric-solutions&#x27;, &#x27;company_name&#x27;: &quot;Ben&#x27;s Electric Solutions&quot;, &#x27;contact_name&#x27;: &#x27;Ben&#x27;, &#x27;contact_email&#x27;: &#x27;info@benselectricsolutionsteam.com&#x27;, &#x27;contact_phone&#x27;: &#x27;403-975-1773&#x27;, &#x27;schema_version&#x27;: &#x27;1.0&#x27;, &#x27;memo_version&#x27;: &#x27;v2&#x27;, &#x27;version&#x27;: &#x27;v2&#x27;, &#x27;source&#x27;: &#x27;onboarding_call&#x27;, &#x27;source_file&#x27;: &#x27;audio.m4a&#x27;, &#x27;business_hours&#x27;: {&#x27;days&#x27;: [&#x27;Monday&#x27;, &#x27;Tuesday&#x27;, &#x27;Wednesday&#x27;, &#x27;Thursday&#x27;, &#x27;Friday&#x27;], &#x27;start&#x27;: &#x27;08:00&#x27;, &#x27;end&#x27;: &#x27;16:35&#x27;, &#x27;timezone&#x27;: &#x27;America/Edmonton&#x27;}, &#x27;office_address&#x27;: &#x27;17119 Sundown Road, Southeast Calgary, Alberta, T2X3D4&#x27;, &#x27;services_supported&#x27;: [&#x27;service calls&#x27;, &#x27;odd jobs&#x27;, &#x27;renovations&#x27;, &#x27;troubleshooting&#x27;, &#x27;new custom homes&#x27;, &#x27;tenant improvements&#x27;, &#x27;EV chargers&#x27;, &#x27;hot tub hookups&#x27;, &#x27;panel changes&#x27;, &#x27;service maintenance&#x27;], &#x27;emergency_definition&#x27;: [&#x27;existing builders&#x27;, &#x27;GNM pressure washing (for properties they manage)&#x27;], &#x27;emergency_routing_rules&#x27;: {&#x27;primary_contact&#x27;: {&#x27;name&#x27;: &#x27;Ben Penoyer&#x27;, &#x27;phone&#x27;: &#x27;403-975-1773&#x27;}, &#x27;fallback_contact&#x27;: None, &#x27;escalation_order&#x27;: None}, &#x27;non_emergency_routing_rules&#x27;: {&#x27;action&#x27;: &#x27;Collect caller name, phone, and reason for call, then dispatch for next business day callback&#x27;, &#x27;details&#x27;: None}, &#x27;call_transfer_rules&#x27;: {&#x27;timeout_seconds&#x27;: 30, &#x27;retries&#x27;: 1, &#x27;fallback_action&#x27;: &#x27;Collect caller information and assure callback within 2 hours&#x27;, &#x27;fallback_message&#x27;: None}, &#x27;integration_constraints&#x27;: [&#x27;Jobber integration&#x27;], &#x27;after_hours_flow_summary&#x27;: &#x27;No emergency calls except for existing builders and GNM pressure washing (for properties they manage)&#x27;, &#x27;office_hours_flow_summary&#x27;: None, &#x27;questions_or_unknowns&#x27;: [&#x27;fallback contact for emergency&#x27;, &#x27;escalation order for emergency&#x27;, &#x27;second number setup&#x27;], &#x27;notes&#x27;: &#x27;Service call fee is $115, and hourly charge is $98. Client wants Clara to mention the service call fee only when asked. Client has a second number that will be used for personal calls and will be set up soon.&#x27;, &#x27;created_at&#x27;: &#x27;2026-03-04T18:00:38+00:00&#x27;, &#x27;updated_at&#x27;: &#x27;2026-03-04T18:00:43+00:00&#x27;}</div>
+  </section>
+
+  <section>
+    <h2>System Prompt Diff</h2>
+    
+    <table class="diff" id="difflib_chg_to0__top"
+           cellspacing="0" cellpadding="0" rules="groups" >
+        <colgroup></colgroup> <colgroup></colgroup> <colgroup></colgroup>
+        <colgroup></colgroup> <colgroup></colgroup> <colgroup></colgroup>
+        <thead><tr><th class="diff_next"><br /></th><th colspan="2" class="diff_header">v1 system_prompt</th><th class="diff_next"><br /></th><th colspan="2" class="diff_header">v2 system_prompt</th></tr></thead>
+        <tbody>
+            <tr><td class="diff_next" id="difflib_chg_to0__0"></td><td class="diff_header" id="from0_14">14</td><td nowrap="nowrap">-&nbsp;Spell&nbsp;email&nbsp;addresses&nbsp;character&nbsp;by&nbsp;character</td><td class="diff_next"></td><td class="diff_header" id="to0_14">14</td><td nowrap="nowrap">-&nbsp;Spell&nbsp;email&nbsp;addresses&nbsp;character&nbsp;by&nbsp;character</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_15">15</td><td nowrap="nowrap">-&nbsp;Say&nbsp;dates&nbsp;in&nbsp;spoken&nbsp;form:&nbsp;"March&nbsp;fifteenth"&nbsp;not&nbsp;"3/15"</td><td class="diff_next"></td><td class="diff_header" id="to0_15">15</td><td nowrap="nowrap">-&nbsp;Say&nbsp;dates&nbsp;in&nbsp;spoken&nbsp;form:&nbsp;"March&nbsp;fifteenth"&nbsp;not&nbsp;"3/15"</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_16">16</td><td nowrap="nowrap">-&nbsp;Always&nbsp;confirm&nbsp;critical&nbsp;information&nbsp;by&nbsp;repeating&nbsp;it&nbsp;back</td><td class="diff_next"></td><td class="diff_header" id="to0_16">16</td><td nowrap="nowrap">-&nbsp;Always&nbsp;confirm&nbsp;critical&nbsp;information&nbsp;by&nbsp;repeating&nbsp;it&nbsp;back</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_17">17</td><td nowrap="nowrap"></td><td class="diff_next"></td><td class="diff_header" id="to0_17">17</td><td nowrap="nowrap"></td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_18">18</td><td nowrap="nowrap">##&nbsp;Business&nbsp;Hours&nbsp;Flow</td><td class="diff_next"></td><td class="diff_header" id="to0_18">18</td><td nowrap="nowrap">##&nbsp;Business&nbsp;Hours&nbsp;Flow</td></tr>
+            <tr><td class="diff_next"><a href="#difflib_chg_to0__1">n</a></td><td class="diff_header" id="from0_19">19</td><td nowrap="nowrap">Business&nbsp;hours:&nbsp;Monday,&nbsp;Tuesday,&nbsp;Wednesday,&nbsp;Thursday,&nbsp;Friday,&nbsp;<span class="diff_sub">starts&nbsp;</span>08:00</td><td class="diff_next"><a href="#difflib_chg_to0__1">n</a></td><td class="diff_header" id="to0_19">19</td><td nowrap="nowrap">Business&nbsp;hours:&nbsp;Monday,&nbsp;Tuesday,&nbsp;Wednesday,&nbsp;Thursday,&nbsp;Friday,&nbsp;08:00<span class="diff_add">-16:35</span></td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_20">20</td><td nowrap="nowrap"></td><td class="diff_next"></td><td class="diff_header" id="to0_20">20</td><td nowrap="nowrap"></td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_21">21</td><td nowrap="nowrap">During&nbsp;business&nbsp;hours,&nbsp;follow&nbsp;this&nbsp;flow:</td><td class="diff_next"></td><td class="diff_header" id="to0_21">21</td><td nowrap="nowrap">During&nbsp;business&nbsp;hours,&nbsp;follow&nbsp;this&nbsp;flow:</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_22">22</td><td nowrap="nowrap">1.&nbsp;Greet&nbsp;the&nbsp;caller:&nbsp;"Thank&nbsp;you&nbsp;for&nbsp;calling&nbsp;Ben's&nbsp;Electric&nbsp;Solutions.&nbsp;This&nbsp;is&nbsp;Clara,&nbsp;how&nbsp;can&nbsp;I&nbsp;help&nbsp;</td><td class="diff_next"></td><td class="diff_header" id="to0_22">22</td><td nowrap="nowrap">1.&nbsp;Greet&nbsp;the&nbsp;caller:&nbsp;"Thank&nbsp;you&nbsp;for&nbsp;calling&nbsp;Ben's&nbsp;Electric&nbsp;Solutions.&nbsp;This&nbsp;is&nbsp;Clara,&nbsp;how&nbsp;can&nbsp;I&nbsp;help&nbsp;</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header">></td><td nowrap="nowrap">you&nbsp;today?"</td><td class="diff_next"></td><td class="diff_header">></td><td nowrap="nowrap">you&nbsp;today?"</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_23">23</td><td nowrap="nowrap">2.&nbsp;Ask&nbsp;purpose:&nbsp;Listen&nbsp;for&nbsp;the&nbsp;reason&nbsp;for&nbsp;the&nbsp;call.</td><td class="diff_next"></td><td class="diff_header" id="to0_23">23</td><td nowrap="nowrap">2.&nbsp;Ask&nbsp;purpose:&nbsp;Listen&nbsp;for&nbsp;the&nbsp;reason&nbsp;for&nbsp;the&nbsp;call.</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_24">24</td><td nowrap="nowrap">3.&nbsp;Collect&nbsp;name&nbsp;and&nbsp;callback&nbsp;number:&nbsp;"May&nbsp;I&nbsp;have&nbsp;your&nbsp;name&nbsp;and&nbsp;a&nbsp;good&nbsp;callback&nbsp;number?"</td><td class="diff_next"></td><td class="diff_header" id="to0_24">24</td><td nowrap="nowrap">3.&nbsp;Collect&nbsp;name&nbsp;and&nbsp;callback&nbsp;number:&nbsp;"May&nbsp;I&nbsp;have&nbsp;your&nbsp;name&nbsp;and&nbsp;a&nbsp;good&nbsp;callback&nbsp;number?"</td></tr>
+        </tbody>        
+        <tbody>
+            <tr><td class="diff_next" id="difflib_chg_to0__1"></td><td class="diff_header" id="from0_32">32</td><td nowrap="nowrap">##&nbsp;After-Hours&nbsp;Flow</td><td class="diff_next"></td><td class="diff_header" id="to0_32">32</td><td nowrap="nowrap">##&nbsp;After-Hours&nbsp;Flow</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_33">33</td><td nowrap="nowrap">After&nbsp;business&nbsp;hours,&nbsp;follow&nbsp;this&nbsp;flow:</td><td class="diff_next"></td><td class="diff_header" id="to0_33">33</td><td nowrap="nowrap">After&nbsp;business&nbsp;hours,&nbsp;follow&nbsp;this&nbsp;flow:</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_34">34</td><td nowrap="nowrap">1.&nbsp;Greet:&nbsp;"Thank&nbsp;you&nbsp;for&nbsp;calling&nbsp;Ben's&nbsp;Electric&nbsp;Solutions.&nbsp;Our&nbsp;office&nbsp;is&nbsp;currently&nbsp;closed."</td><td class="diff_next"></td><td class="diff_header" id="to0_34">34</td><td nowrap="nowrap">1.&nbsp;Greet:&nbsp;"Thank&nbsp;you&nbsp;for&nbsp;calling&nbsp;Ben's&nbsp;Electric&nbsp;Solutions.&nbsp;Our&nbsp;office&nbsp;is&nbsp;currently&nbsp;closed."</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_35">35</td><td nowrap="nowrap">2.&nbsp;Ask&nbsp;purpose:&nbsp;"Are&nbsp;you&nbsp;calling&nbsp;about&nbsp;an&nbsp;emergency&nbsp;or&nbsp;a&nbsp;non-emergency&nbsp;matter?"</td><td class="diff_next"></td><td class="diff_header" id="to0_35">35</td><td nowrap="nowrap">2.&nbsp;Ask&nbsp;purpose:&nbsp;"Are&nbsp;you&nbsp;calling&nbsp;about&nbsp;an&nbsp;emergency&nbsp;or&nbsp;a&nbsp;non-emergency&nbsp;matter?"</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_36">36</td><td nowrap="nowrap">3.&nbsp;Confirm&nbsp;if&nbsp;emergency:</td><td class="diff_next"></td><td class="diff_header" id="to0_36">36</td><td nowrap="nowrap">3.&nbsp;Confirm&nbsp;if&nbsp;emergency:</td></tr>
+            <tr><td class="diff_next"><a href="#difflib_chg_to0__top">t</a></td><td class="diff_header" id="from0_37">37</td><td nowrap="nowrap"><span class="diff_sub">&nbsp;&nbsp;&nbsp;Emergencies&nbsp;include:&nbsp;some&nbsp;regular&nbsp;property&nbsp;managers&nbsp;and&nbsp;GCs.</span></td><td class="diff_next"><a href="#difflib_chg_to0__top">t</a></td><td class="diff_header" id="to0_37">37</td><td nowrap="nowrap"><span class="diff_add">&nbsp;&nbsp;&nbsp;Emergencies&nbsp;include:&nbsp;existing&nbsp;builders,&nbsp;GNM&nbsp;pressure&nbsp;washing&nbsp;(for&nbsp;properties&nbsp;they&nbsp;manage).</span></td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_38">38</td><td nowrap="nowrap">&nbsp;&nbsp;&nbsp;-&nbsp;Ask:&nbsp;"Can&nbsp;you&nbsp;describe&nbsp;what's&nbsp;happening&nbsp;so&nbsp;I&nbsp;can&nbsp;determine&nbsp;the&nbsp;best&nbsp;way&nbsp;to&nbsp;help?"</td><td class="diff_next"></td><td class="diff_header" id="to0_38">38</td><td nowrap="nowrap">&nbsp;&nbsp;&nbsp;-&nbsp;Ask:&nbsp;"Can&nbsp;you&nbsp;describe&nbsp;what's&nbsp;happening&nbsp;so&nbsp;I&nbsp;can&nbsp;determine&nbsp;the&nbsp;best&nbsp;way&nbsp;to&nbsp;help?"</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_39">39</td><td nowrap="nowrap"></td><td class="diff_next"></td><td class="diff_header" id="to0_39">39</td><td nowrap="nowrap"></td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_40">40</td><td nowrap="nowrap">4.&nbsp;If&nbsp;EMERGENCY:</td><td class="diff_next"></td><td class="diff_header" id="to0_40">40</td><td nowrap="nowrap">4.&nbsp;If&nbsp;EMERGENCY:</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_41">41</td><td nowrap="nowrap">&nbsp;&nbsp;&nbsp;a.&nbsp;Collect&nbsp;name,&nbsp;callback&nbsp;number,&nbsp;and&nbsp;address&nbsp;immediately.</td><td class="diff_next"></td><td class="diff_header" id="to0_41">41</td><td nowrap="nowrap">&nbsp;&nbsp;&nbsp;a.&nbsp;Collect&nbsp;name,&nbsp;callback&nbsp;number,&nbsp;and&nbsp;address&nbsp;immediately.</td></tr>
+            <tr><td class="diff_next"></td><td class="diff_header" id="from0_42">42</td><td nowrap="nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;"I&nbsp;need&nbsp;your&nbsp;name,&nbsp;a&nbsp;callback&nbsp;number,&nbsp;and&nbsp;the&nbsp;address&nbsp;of&nbsp;the&nbsp;emergency."</td><td class="diff_next"></td><td class="diff_header" id="to0_42">42</td><td nowrap="nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;"I&nbsp;need&nbsp;your&nbsp;name,&nbsp;a&nbsp;callback&nbsp;number,&nbsp;and&nbsp;the&nbsp;address&nbsp;of&nbsp;the&nbsp;emergency."</td></tr>
+        </tbody>
+    </table>
+  </section>
+</body>
+</html>

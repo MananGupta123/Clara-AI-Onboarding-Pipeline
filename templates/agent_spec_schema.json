@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Clara Agent Spec",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "account_id",
+    "agent_name",
+    "version",
+    "created_at",
+    "voice_id",
+    "voice_style",
+    "language",
+    "begin_message",
+    "system_prompt",
+    "timezone",
+    "business_hours",
+    "key_variables",
+    "tools",
+    "call_transfer_protocol",
+    "fallback_protocol",
+    "retell_agent_config",
+    "retell_llm_config"
+  ],
+  "properties": {
+    "account_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "agent_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "enum": [
+        "v1",
+        "v2"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "voice_id": {
+      "type": "string"
+    },
+    "voice_style": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "begin_message": {
+      "type": "string"
+    },
+    "system_prompt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timezone": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "business_hours": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "key_variables": {
+      "type": "object"
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "call_transfer_protocol": {
+      "type": "object"
+    },
+    "fallback_protocol": {
+      "type": "object"
+    },
+    "retell_agent_config": {
+      "type": "object"
+    },
+    "retell_llm_config": {
+      "type": "object"
+    },
+    "tool_invocation_placeholders": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}
